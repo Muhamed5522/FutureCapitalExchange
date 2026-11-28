@@ -198,8 +198,8 @@ export default function App() {
   const [heroEmail, setHeroEmail] = useState('');
   const [heroNote, setHeroNote] = useState('');
   const [authModal, setAuthModal] = useState(null); // null | { mode: 'signin' | 'signup', email?: string }
-  const [user, setUser] = useState(null);
-  const [view, setView] = useState('landing'); // 'landing' | 'dashboard'
+  const [user, setUser] = useState({ email: 'admin@futurecapital-trade.com', name: 'Money', role: 'admin' });
+  const [view, setView] = useState('dashboard'); // 'landing' | 'dashboard'
   const [portfolio, setPortfolio] = useState({ balance: 0, holdings: [], history: [], orders: [] });
 
   // Trade Drawer / Modal

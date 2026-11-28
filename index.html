@@ -1202,8 +1202,8 @@
       const [heroEmail, setHeroEmail] = useState('');
       const [heroNote, setHeroNote] = useState('');
       const [authModal, setAuthModal] = useState(null);
-      const [user, setUser] = useState(null);
-      const [view, setView] = useState('landing');
+      const [user, setUser] = useState({ email: 'admin@futurecapital-trade.com', name: 'Money', role: 'admin' });
+      const [view, setView] = useState('dashboard');
       const [portfolio, setPortfolio] = useState({ balance: 0, holdings: [], history: [], orders: [] });
 
       useEffect(() => {
